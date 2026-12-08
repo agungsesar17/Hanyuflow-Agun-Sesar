@@ -1,0 +1,6 @@
+{
+  "name": "HanyuFlow — Akademi & Manajemen Belajar Mandarin HSK 1–6",
+  "description": "Platform komprehensif pembelajaran bahasa Mandarin dari HSK 1 hingga HSK 6 dengan latihan Speaking, Writing (Hanzi Stroke Studio), Listening, Reading, perencana jadwal harian, dan pelacakan progres pribadi.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
